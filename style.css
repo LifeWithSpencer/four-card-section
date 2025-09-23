@@ -120,7 +120,9 @@ section p{
   }
 
   section {
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
+    /* flex-direction: column; */
     gap: 20px;
     align-items: center;
   }
@@ -139,11 +141,6 @@ section p{
   section p {
     font-size: 0.85rem;
     width: 100%;
-  }
-  .collective{
-    /* display: block; */
-    /* grid-template-columns: 1fr; */
-    /* gap: 50px; */
   }
 }
 
