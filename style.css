@@ -93,7 +93,7 @@ section p{
     gap: 50px;
 }
     /* Phones */
-@media screen and (max-width: 375px) {
+@media screen and (max-width: 600px) {
   main {
     padding: 20px;
     display: flex;
@@ -112,7 +112,7 @@ section p{
   }
 
   .tech {
-    width: 100%;
+    width: 50%;
     padding: 0 10px;
     font-size: 0.9rem;
     line-height: 1.4;
