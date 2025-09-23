@@ -90,7 +90,7 @@ section p{
 .collective{
     display: grid;
     grid-template-columns: 1fr;
-    gap: 50px;
+    gap: 20px;
 }
     /* Phones */
 @media screen and (max-width: 600px) {
@@ -112,7 +112,7 @@ section p{
   }
 
   .tech {
-    width: 50%;
+    width: 90%;
     padding: 0 10px;
     font-size: 0.9rem;
     line-height: 1.4;
@@ -127,7 +127,7 @@ section p{
 
   .first, .second, .third, .forth {
     width: 100%;
-    max-width: 320px; /* keeps cards from stretching too wide */
+    max-width: 320px; 
     padding: 20px;
   }
 
@@ -139,6 +139,11 @@ section p{
   section p {
     font-size: 0.85rem;
     width: 100%;
+  }
+  .collective{
+    /* display: block; */
+    /* grid-template-columns: 1fr; */
+    /* gap: 50px; */
   }
 }
 
